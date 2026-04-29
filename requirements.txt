@@ -1,0 +1,19 @@
+# Core RAG pipeline
+pymupdf==1.24.10
+pdfplumber==0.11.4
+sentence-transformers==3.2.1
+chromadb==0.5.20
+ollama==0.3.3
+
+# UI
+streamlit==1.39.0
+
+# Testing
+pytest==8.3.3
+pytest-mock==3.14.0
+reportlab==4.2.5
+
+# Utilities
+python-dotenv==1.0.1
+requests>=2.31.0
+rank_bm25>=0.2.2

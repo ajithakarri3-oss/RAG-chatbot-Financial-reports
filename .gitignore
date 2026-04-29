@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+.env
+data/pdfs/*.pdf
+data/chroma_db/
+.DS_Store
+.idea/
+.vscode/
+*.egg-info/
